@@ -1,0 +1,408 @@
+[
+  {
+    "subject": "English",
+    "chapter": "Reading Skills",
+    "catalog_id": "english-ch-01",
+    "mapped_question_count_approx": 10,
+    "coverage_note": "Unseen factual/discursive passages; inference; vocabulary in context"
+  },
+  {
+    "subject": "English",
+    "chapter": "Grammar & Writing",
+    "catalog_id": "english-ch-02",
+    "mapped_question_count_approx": 0,
+    "coverage_note": "Contextual grammar: tenses, modals, subject-verb agreement, reported speech, determiners — verify exact syllabus blueprint"
+  },
+  {
+    "subject": "English",
+    "chapter": "Grammar & Writing",
+    "catalog_id": "english-ch-03",
+    "mapped_question_count_approx": 0,
+    "coverage_note": "Formal letter"
+  },
+  {
+    "subject": "English",
+    "chapter": "Grammar & Writing",
+    "catalog_id": "english-ch-04",
+    "mapped_question_count_approx": 0,
+    "coverage_note": "Analytical paragraph"
+  },
+  {
+    "subject": "English",
+    "chapter": "First Flight",
+    "catalog_id": "english-ch-05",
+    "mapped_question_count_approx": 0,
+    "coverage_note": "A Letter to God; Nelson Mandela: Long Walk to Freedom; Two Stories about Flying; From the Diary of Anne Frank; Glimpses of India; Mijbil the Otter; Madam Rides the Bus; The Sermon at Benares; The Proposal"
+  },
+  {
+    "subject": "English",
+    "chapter": "First Flight Poems",
+    "catalog_id": "english-ch-06",
+    "mapped_question_count_approx": 0,
+    "coverage_note": "Dust of Snow; Fire and Ice; A Tiger in the Zoo; How to Tell Wild Animals; The Ball Poem; Amanda!; The Trees; Fog; The Tale of Custard the Dragon; For Anne Gregory"
+  },
+  {
+    "subject": "English",
+    "chapter": "Footprints Without Feet",
+    "catalog_id": "english-ch-07",
+    "mapped_question_count_approx": 10,
+    "coverage_note": "A Triumph of Surgery; The Thief’s Story; The Midnight Visitor; A Question of Trust; Footprints Without Feet; The Making of a Scientist; The Necklace; Bholi; The Book That Saved the Earth"
+  },
+  {
+    "subject": "English",
+    "chapter": "A Letter to God",
+    "catalog_id": "english-exp-01",
+    "mapped_question_count_approx": 14,
+    "coverage_note": "Lencho’s faith, hailstorm, letter to God, post office employees’ response"
+  },
+  {
+    "subject": "English",
+    "chapter": "Nelson Mandela",
+    "catalog_id": "english-exp-02",
+    "mapped_question_count_approx": 14,
+    "coverage_note": "apartheid, freedom, courage, twin obligations, courage as triumph over fear"
+  },
+  {
+    "subject": "English",
+    "chapter": "Two Stories about Flying",
+    "catalog_id": "english-exp-03",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "fear of flying, mother seagull, first flight, mysterious black aeroplane"
+  },
+  {
+    "subject": "English",
+    "chapter": "From the Diary of Anne Frank",
+    "catalog_id": "english-exp-04",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "diary as confidante, loneliness, Mr Keesing, writing as self-expression"
+  },
+  {
+    "subject": "English",
+    "chapter": "Glimpses of India",
+    "catalog_id": "english-exp-05",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "Coorg, coffee, Kodavu people, baker of Goa, tea gardens of Assam"
+  },
+  {
+    "subject": "English",
+    "chapter": "Mijbil the Otter",
+    "catalog_id": "english-exp-06",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "Mijbil as pet otter, playfulness, adaptation, London journey"
+  },
+  {
+    "subject": "English",
+    "chapter": "Madam Rides the Bus",
+    "catalog_id": "english-exp-07",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "Valli’s planning, bus journey, curiosity, dead cow, maturity"
+  },
+  {
+    "subject": "English",
+    "chapter": "The Sermon at Benares",
+    "catalog_id": "english-exp-08",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "Kisa Gotami, death, mustard seeds, acceptance of mortality"
+  },
+  {
+    "subject": "English",
+    "chapter": "The Proposal",
+    "catalog_id": "english-exp-09",
+    "mapped_question_count_approx": 10,
+    "coverage_note": "Lomov, Natalya, Chubukov, land dispute, Oxen Meadows, marriage proposal"
+  },
+  {
+    "subject": "English",
+    "chapter": "Dust of Snow",
+    "catalog_id": "english-exp-10",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "crow, hemlock tree, changed mood, small natural moment"
+  },
+  {
+    "subject": "English",
+    "chapter": "Fire and Ice",
+    "catalog_id": "english-exp-11",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "desire, hatred, destructive human emotions"
+  },
+  {
+    "subject": "English",
+    "chapter": "A Tiger in the Zoo",
+    "catalog_id": "english-exp-12",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "caged tiger, natural habitat, freedom, contrast"
+  },
+  {
+    "subject": "English",
+    "chapter": "How to Tell Wild Animals",
+    "catalog_id": "english-exp-13",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "comic descriptions, identifying features, irony"
+  },
+  {
+    "subject": "English",
+    "chapter": "The Ball Poem",
+    "catalog_id": "english-exp-14",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "lost ball, childhood loss, responsibility, acceptance"
+  },
+  {
+    "subject": "English",
+    "chapter": "Amanda!",
+    "catalog_id": "english-exp-15",
+    "mapped_question_count_approx": 10,
+    "coverage_note": "constant instructions, imagined escape, child’s need for space"
+  },
+  {
+    "subject": "English",
+    "chapter": "The Trees",
+    "catalog_id": "english-exp-16",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "trees moving out, indoor confinement, return to nature"
+  },
+  {
+    "subject": "English",
+    "chapter": "Fog",
+    "catalog_id": "english-exp-17",
+    "mapped_question_count_approx": 10,
+    "coverage_note": "fog as cat, silent arrival and departure"
+  },
+  {
+    "subject": "English",
+    "chapter": "The Tale of Custard the Dragon",
+    "catalog_id": "english-exp-18",
+    "mapped_question_count_approx": 10,
+    "coverage_note": "mock bravery, real courage, pirate, contrast between boasting and action"
+  },
+  {
+    "subject": "English",
+    "chapter": "For Anne Gregory",
+    "catalog_id": "english-exp-19",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "outer beauty, inner worth, love, identity"
+  },
+  {
+    "subject": "English",
+    "chapter": "A Triumph of Surgery",
+    "catalog_id": "english-exp-20",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "Tricki’s overfeeding, Dr Herriot, simple diet and exercise"
+  },
+  {
+    "subject": "English",
+    "chapter": "The Thief’s Story",
+    "catalog_id": "english-exp-21",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "Hari Singh, Anil, theft, trust, education, return"
+  },
+  {
+    "subject": "English",
+    "chapter": "The Midnight Visitor",
+    "catalog_id": "english-exp-22",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "Ausable, Max, balcony trick, quick thinking"
+  },
+  {
+    "subject": "English",
+    "chapter": "A Question of Trust",
+    "catalog_id": "english-exp-23",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "Horace Danby, Sherry the “lady”, fingerprints, irony"
+  },
+  {
+    "subject": "English",
+    "chapter": "Footprints Without Feet",
+    "catalog_id": "english-exp-24",
+    "mapped_question_count_approx": 10,
+    "coverage_note": "Griffin, invisibility, misuse of science, lawlessness"
+  },
+  {
+    "subject": "English",
+    "chapter": "The Making of a Scientist",
+    "catalog_id": "english-exp-25",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "Richard Ebright, curiosity, butterfly research, perseverance"
+  },
+  {
+    "subject": "English",
+    "chapter": "The Necklace",
+    "catalog_id": "english-exp-26",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "Matilda, borrowed necklace, years of hardship, revelation"
+  },
+  {
+    "subject": "English",
+    "chapter": "Bholi",
+    "catalog_id": "english-exp-27",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "neglect, stammer, education, teacher, refusal of dowry marriage"
+  },
+  {
+    "subject": "English",
+    "chapter": "The Book That Saved the Earth",
+    "catalog_id": "english-exp-28",
+    "mapped_question_count_approx": 10,
+    "coverage_note": "Think-Tank, nursery rhymes, Martian misinterpretation, humour"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "अपठित बोध",
+    "catalog_id": "hindi_a-ch-01",
+    "mapped_question_count_approx": 5,
+    "coverage_note": "अपठित गद्यांश; मुख्य विचार, तथ्य, निष्कर्ष, शब्दार्थ"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "व्यावहारिक व्याकरण",
+    "catalog_id": "hindi_a-ch-02",
+    "mapped_question_count_approx": 0,
+    "coverage_note": "रचना के आधार पर वाक्य-भेद; वाच्य; पद-परिचय; अलंकार — exact syllabus distribution recheck"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "रचनात्मक लेखन",
+    "catalog_id": "hindi_a-ch-03",
+    "mapped_question_count_approx": 0,
+    "coverage_note": "अनुच्छेद और औपचारिक पत्र — all official formats/word limits still to be mapped"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "क्षितिज भाग–2",
+    "catalog_id": "hindi_a-ch-04",
+    "mapped_question_count_approx": 0,
+    "coverage_note": "सूरदास के पद; राम-लक्ष्मण-परशुराम संवाद; सवैया और कवित्त; आत्मकथ्य; उत्साह; अट नहीं रही है; यह दंतुरित मुसकान; फसल; छाया मत छूना; कन्यादान; संगतकार"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "क्षितिज भाग–2 गद्य",
+    "catalog_id": "hindi_a-ch-05",
+    "mapped_question_count_approx": 0,
+    "coverage_note": "नेताजी का चश्मा; बालगोबिन भगत; लखनवी अंदाज़; मानवीय करुणा की दिव्य चमक; एक कहानी यह भी; स्त्री शिक्षा के विरोधी कुतर्कों का खंडन; नौबतखाने में इबादत; संस्कृति"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "कृतिका भाग–2",
+    "catalog_id": "hindi_a-ch-06",
+    "mapped_question_count_approx": 0,
+    "coverage_note": "माता का अँचल; जॉर्ज पंचम की नाक; साना-साना हाथ जोड़ि; एही ठैयाँ झुलनी हेरानी हो रामा!; मैं क्यों लिखता हूँ"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "सूरदास के पद",
+    "catalog_id": "hindi-exp-01",
+    "mapped_question_count_approx": 13,
+    "coverage_note": "गोपियों का कृष्ण-प्रेम, विरह, उद्धव का ज्ञान-योग, भाव और भक्ति"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "राम-लक्ष्मण-परशुराम संवाद",
+    "catalog_id": "hindi-exp-02",
+    "mapped_question_count_approx": 13,
+    "coverage_note": "धनुष-भंग, परशुराम का क्रोध, लक्ष्मण का व्यंग्य, राम की विनम्रता"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "आत्मकथ्य",
+    "catalog_id": "hindi-exp-03",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "कवि की आत्मकथा लिखने की दुविधा, निजी अनुभव, विनम्रता"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "उत्साह",
+    "catalog_id": "hindi-exp-04",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "बादल, नवजीवन, परिवर्तन, आह्वान"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "अट नहीं रही है",
+    "catalog_id": "hindi-exp-05",
+    "mapped_question_count_approx": 10,
+    "coverage_note": "वसंत, प्रकृति की व्यापकता, सौंदर्य का फैलाव"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "यह दंतुरित मुसकान",
+    "catalog_id": "hindi-exp-06",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "शिशु की मुसकान, जीवन-स्फूर्ति, वात्सल्य"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "फसल",
+    "catalog_id": "hindi-exp-07",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "प्रकृति, पानी, मिट्टी, सूर्य, हवा, किसान का श्रम"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "संगतकार",
+    "catalog_id": "hindi-exp-08",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "मुख्य कलाकार, सहायक कलाकार, त्याग, सामूहिकता"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "नेताजी का चश्मा",
+    "catalog_id": "hindi-exp-09",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "कैप्टन की देशभक्ति, मूर्ति, चश्मा, कस्बे की संवेदना"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "बालगोबिन भगत",
+    "catalog_id": "hindi-exp-10",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "भक्ति, कबीरपंथ, जीवन-मृत्यु, सामाजिक रूढ़ियों से अलग दृष्टि"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "लखनवी अंदाज़",
+    "catalog_id": "hindi-exp-11",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "नवाबी तहज़ीब, दिखावा, खीरा प्रसंग, व्यंग्य"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "एक कहानी यह भी",
+    "catalog_id": "hindi-exp-12",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "लेखिका का बचपन, पिता का प्रभाव, शिक्षा, स्वतंत्र पहचान"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "नौबतखाने में इबादत",
+    "catalog_id": "hindi-exp-13",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "बिस्मिल्ला खाँ, शहनाई, साधना, बनारस, संगीत और आस्था"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "संस्कृति",
+    "catalog_id": "hindi-exp-14",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "सभ्यता और संस्कृति, मानवीय विकास, विवेक"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "माता का अँचल",
+    "catalog_id": "hindi-exp-15",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "बाल्यकाल, माँ का स्नेह, पिता-माता का संबंध, ग्रामीण जीवन"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "साना-साना हाथ जोड़ि",
+    "catalog_id": "hindi-exp-16",
+    "mapped_question_count_approx": 12,
+    "coverage_note": "सिक्किम यात्रा, प्रकृति, स्थानीय संस्कृति, पर्यावरण"
+  },
+  {
+    "subject": "Hindi A",
+    "chapter": "मैं क्यों लिखता हूँ",
+    "catalog_id": "hindi-exp-17",
+    "mapped_question_count_approx": 11,
+    "coverage_note": "लेखन-प्रेरणा, आंतरिक अनुभव, संवेदना, अभिव्यक्ति"
+  }
+]

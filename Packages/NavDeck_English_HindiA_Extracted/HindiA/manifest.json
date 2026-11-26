@@ -1,0 +1,13 @@
+{
+  "packageId": "com.navdeck.hindi-a.cbse.class10.2026_27",
+  "name": "NavDeck Hindi Course A Class 10 2026-27 Practice Bank",
+  "version": "1.2.0-expanded-qa-candidate",
+  "class": "10",
+  "board": "CBSE",
+  "subject": "Hindi Course A",
+  "subjectCode": "002",
+  "language": "hi",
+  "questionCount": 300,
+  "status": "expanded_qa_candidate_not_fully_human_verified",
+  "description": "Expanded original practice bank aligned to the official 2026-27 Hindi Course A syllabus, with excluded texts guarded. Structural QA performed; literature answers still require line-by-line NCERT review and actual NavDeck import testing. Not official PYQs."
+}

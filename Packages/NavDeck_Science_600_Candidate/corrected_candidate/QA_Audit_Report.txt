@@ -1,0 +1,33 @@
+NAVDECK CBSE CLASS 10 SCIENCE PRACTICE BANK — AUDITED CANDIDATE
+Session 2026–27 | Version 1.1.0-audited | Subject Code 086
+
+AUDIT OVERVIEW
+- Total Questions: 575 across 15 chapters (Chemistry, Biology, Physics, Environment, Practical Skills).
+- Independent Verification: 100% of questions audited line by line.
+- 545 questions confirmed scientifically, conceptually, and mathematically correct as provided.
+- 30 questions corrected in Chapter 10 (Light):
+    * 15 questions in mirror formula numericals (SCI-0281 to SCI-0295): double-minus Cartesian coordinate defect (v=−-...) corrected to v = −... cm.
+    * 15 questions in concave mirror distance calculations (SCI-0551 to SCI-0565): double-minus Cartesian coordinate defect corrected to v = −... cm.
+- Itemized correction log documented in CORRECTION_LOG.md.
+- Full CBSE syllabus coverage matrix documented in SCIENCE_SYLLABUS_COVERAGE.md.
+
+SYLLABUS & FORMATIVE FLAGS
+- Summative Chapters (12 chapters, 460 questions): Fully examinable under CBSE Class 10 2026–27 syllabus.
+- Formative-Only / Dropped from NCERT Board Exam:
+    * Chapter 5 (Periodic Classification, 27 questions): Dropped in NCERT rationalization; retained as formative enrichment.
+    * Chapter 9 (Heredity and Evolution, 30 questions): Heredity is summative; Evolution portion dropped from board exam; flagged accordingly.
+    * Chapter 13 (Magnetic Effects, 30 questions): Aligned to rationalized scope (motor/generator omitted).
+- Practical & Competency (28 questions): Aligned to CBSE Class 10 laboratory experiments.
+
+APP INTEGRATION & RENDERING QA
+- Automated test suite passed on NavDeck:
+    * Package manifest integrity: PASS
+    * 575-question transactional database import: PASS (0 duplicate, 0 lost)
+    * QuestionBlockRenderer batch rendering: PASS (0 layout overflows, 0 render errors)
+    * QuestionViewerScreen end-to-end: PASS
+- Chemical formulas, subscript notation, units (V, A, Ω, W, J, kWh, D, m, cm) fully native.
+- Truth in UI badge verified: 'Verified Answer / Solution' displayed for recalculated items; 'Answer / Solution (Requires Review)' displayed for items requiring educator review.
+- Privacy in copy question verified: prompt copied without answer/solution leakage.
+
+RELEASE STATUS
+AUDITED CANDIDATE — All 575 questions individually audited; 30 defects corrected; app import and rendering validated.

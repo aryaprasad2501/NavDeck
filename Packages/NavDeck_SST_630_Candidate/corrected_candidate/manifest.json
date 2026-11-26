@@ -1,0 +1,19 @@
+{
+  "packageId": "navdeck-cbse10-sst-audited-2026-27",
+  "packageVersion": "2.0.0-audited",
+  "version": "2.0.0-audited",
+  "name": "CBSE Class 10 Social Science — Audited & Gap-Filled Complete Question Bank",
+  "title": "CBSE Class 10 Social Science — Audited & Gap-Filled Complete Question Bank",
+  "packageName": "CBSE Class 10 Social Science — Audited & Gap-Filled Complete Question Bank",
+  "subjectId": "social-science",
+  "subjectName": "Social Science",
+  "subject": "Social Science",
+  "class": "10",
+  "board": "CBSE",
+  "session": "2026-27",
+  "questionCount": 883,
+  "chapterCount": 21,
+  "provenance": "Original practice candidate questions audited line-by-line; not official CBSE PYQs. Factual and mathematical verification completed; status: Audited Candidate.",
+  "syllabusReference": "CBSE Class X Social Science (087), 2026-27 official curriculum PDF and SQP blueprint",
+  "exportedAt": "2026-10-29T10:00:00Z"
+}

@@ -1,0 +1,83 @@
+{
+  "subjects": [
+    {
+      "id": "mathematics-standard",
+      "name": "Mathematics Standard",
+      "class": "10",
+      "board": "CBSE",
+      "session": "2026-27",
+      "chapters": [
+        {
+          "id": "real-numbers",
+          "name": "Real Numbers",
+          "questionCount": 36
+        },
+        {
+          "id": "polynomials",
+          "name": "Polynomials",
+          "questionCount": 36
+        },
+        {
+          "id": "pair-of-linear-equations",
+          "name": "Pair of Linear Equations in Two Variables",
+          "questionCount": 36
+        },
+        {
+          "id": "quadratic-equations",
+          "name": "Quadratic Equations",
+          "questionCount": 36
+        },
+        {
+          "id": "arithmetic-progressions",
+          "name": "Arithmetic Progressions",
+          "questionCount": 36
+        },
+        {
+          "id": "coordinate-geometry",
+          "name": "Coordinate Geometry",
+          "questionCount": 36
+        },
+        {
+          "id": "triangles",
+          "name": "Triangles",
+          "questionCount": 36
+        },
+        {
+          "id": "circles",
+          "name": "Circles",
+          "questionCount": 36
+        },
+        {
+          "id": "introduction-to-trigonometry",
+          "name": "Introduction to Trigonometry",
+          "questionCount": 36
+        },
+        {
+          "id": "applications-of-trigonometry",
+          "name": "Some Applications of Trigonometry",
+          "questionCount": 36
+        },
+        {
+          "id": "areas-related-to-circles",
+          "name": "Areas Related to Circles",
+          "questionCount": 36
+        },
+        {
+          "id": "surface-areas-and-volumes",
+          "name": "Surface Areas and Volumes",
+          "questionCount": 36
+        },
+        {
+          "id": "statistics",
+          "name": "Statistics",
+          "questionCount": 36
+        },
+        {
+          "id": "probability",
+          "name": "Probability",
+          "questionCount": 32
+        }
+      ]
+    }
+  ]
+}

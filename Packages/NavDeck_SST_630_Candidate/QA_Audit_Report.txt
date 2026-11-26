@@ -1,0 +1,24 @@
+NavDeck SST 630 — QA / AUDIT STATUS
+Status: CANDIDATE ONLY — NOT A VERIFIED PRODUCTION RELEASE
+
+Counts:
+- Total questions: 630
+- Chapter/topic groups: 21 (History 5, Geography 7, Political Science 5, Economics 4)
+- IDs unique: PASS
+- Exact question stems unique: PASS
+- Required structural fields present: checked by generation assertions
+- ZIP integrity: checked at packaging time
+
+Critical content-quality disclosure:
+- These are original practice candidates, not official CBSE previous-year questions.
+- Question stems and answer keys were template-assisted from chapter concept summaries. They have NOT been independently human-verified line by line.
+- Assertion–Reason items are provisional and their truth/explanation logic must be reviewed individually; do not treat them as verified.
+- Answers are concise core-answer summaries, not guaranteed full marking-scheme responses.
+- Syllabus restrictions: The Making of a Global World is board-assessed only for subtopics 1–1.3; The Age of Industrialisation is periodic-assessment only; Lifelines of National Economy is map-pointing only in the board exam; Globalisation and the Indian Economy has only the specified subtopics in the board examination; Consumer Rights is project work.
+- Map-work completeness is not established. A dedicated verified map-location drill set and chapter-by-chapter coverage audit are still required.
+- App import/render tests have NOT been run on this package. Test in an isolated NavDeck profile before production import.
+
+Official syllabus source: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf
+Official CBSE Class X 2026-27 SQP/MS page: https://cbseacademic.nic.in/SQP_CLASSX_2026-27.html
+
+Release recommendation: use only as a draft practice candidate until independent content, syllabus, map-work, answer-quality, importer, and rendering audits are completed.

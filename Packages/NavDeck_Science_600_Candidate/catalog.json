@@ -1,0 +1,101 @@
+{
+  "subjects": [
+    {
+      "name": "Science",
+      "class": 10,
+      "session": "CBSE 2026-27",
+      "chapters": [
+        {
+          "name": "Chemical Reactions and Equations",
+          "syllabusStatus": "Summative",
+          "subjectArea": "Chemistry",
+          "questionCount": 30
+        },
+        {
+          "name": "Acids, Bases and Salts",
+          "syllabusStatus": "Summative",
+          "subjectArea": "Chemistry",
+          "questionCount": 30
+        },
+        {
+          "name": "Metals and Non-metals",
+          "syllabusStatus": "Summative",
+          "subjectArea": "Chemistry",
+          "questionCount": 30
+        },
+        {
+          "name": "Carbon and its Compounds",
+          "syllabusStatus": "Summative",
+          "subjectArea": "Chemistry",
+          "questionCount": 30
+        },
+        {
+          "name": "Periodic Classification of Elements",
+          "syllabusStatus": "Formative-only",
+          "subjectArea": "Chemistry",
+          "questionCount": 27
+        },
+        {
+          "name": "Life Processes",
+          "syllabusStatus": "Summative",
+          "subjectArea": "Biology",
+          "questionCount": 30
+        },
+        {
+          "name": "Control and Coordination",
+          "syllabusStatus": "Summative",
+          "subjectArea": "Biology",
+          "questionCount": 30
+        },
+        {
+          "name": "How do Organisms Reproduce?",
+          "syllabusStatus": "Summative",
+          "subjectArea": "Biology",
+          "questionCount": 30
+        },
+        {
+          "name": "Heredity and Evolution",
+          "syllabusStatus": "Formative-only / check school plan",
+          "subjectArea": "Biology",
+          "questionCount": 30
+        },
+        {
+          "name": "Light: Reflection and Refraction",
+          "syllabusStatus": "Summative",
+          "subjectArea": "Physics",
+          "questionCount": 60
+        },
+        {
+          "name": "The Human Eye and the Colourful World",
+          "syllabusStatus": "Summative",
+          "subjectArea": "Physics",
+          "questionCount": 30
+        },
+        {
+          "name": "Electricity",
+          "syllabusStatus": "Summative",
+          "subjectArea": "Physics",
+          "questionCount": 120
+        },
+        {
+          "name": "Magnetic Effects of Electric Current",
+          "syllabusStatus": "Check annual-syllabus note",
+          "subjectArea": "Physics",
+          "questionCount": 30
+        },
+        {
+          "name": "Our Environment",
+          "syllabusStatus": "Summative",
+          "subjectArea": "Environment",
+          "questionCount": 40
+        },
+        {
+          "name": "Practical Skills and Integrated Case Studies",
+          "syllabusStatus": "Practical / competency practice",
+          "subjectArea": "Integrated",
+          "questionCount": 28
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "packageId": "navdeck-cbse10-sst-630-candidate-2026-27",
+  "packageVersion": "1.0.0-candidate",
+  "title": "CBSE Class 10 Social Science — 630 Question Candidate Bank",
+  "subjectId": "social-science",
+  "class": "10",
+  "board": "CBSE",
+  "session": "2026-27",
+  "questionCount": 630,
+  "chapterCount": 21,
+  "provenance": "Original practice candidate questions; not official CBSE PYQs. Independent human review required.",
+  "syllabusReference": "CBSE Class X Social Science (087), 2026-27 official curriculum PDF"
+}

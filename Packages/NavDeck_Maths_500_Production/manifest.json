@@ -1,0 +1,41 @@
+{
+  "packageId": "navdeck-maths-standard-cbse-class10-2026-27-500",
+  "packageVersion": "4.0.0",
+  "title": "NavDeck Mathematics Standard — 500 Question Bank",
+  "subjectId": "mathematics-standard",
+  "class": "10",
+  "board": "CBSE",
+  "session": "2026-27",
+  "questionCount": 500,
+  "chapterCount": 14,
+  "provenance": "Original practice questions written in a CBSE-style format; not official CBSE PYQs.",
+  "qaStatus": "Formula-constructed and programmatically checked release candidate; NavDeck on-device import/render test remains required.",
+  "difficultyCounts": {
+    "Medium": 261,
+    "Extreme Challenge": 121,
+    "Hard": 118
+  },
+  "chapterCounts": {
+    "Real Numbers": 36,
+    "Polynomials": 36,
+    "Pair of Linear Equations in Two Variables": 36,
+    "Quadratic Equations": 36,
+    "Arithmetic Progressions": 36,
+    "Coordinate Geometry": 36,
+    "Triangles": 36,
+    "Circles": 36,
+    "Introduction to Trigonometry": 36,
+    "Some Applications of Trigonometry": 36,
+    "Areas Related to Circles": 36,
+    "Surface Areas and Volumes": 36,
+    "Statistics": 36,
+    "Probability": 32
+  },
+  "files": [
+    "catalog.json",
+    "questions.json",
+    "QA_Audit_Report.txt",
+    "Questions_Only.pdf",
+    "Answers_and_Worked_Solutions.pdf"
+  ]
+}

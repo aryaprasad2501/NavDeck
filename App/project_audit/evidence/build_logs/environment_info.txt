@@ -1,0 +1,22 @@
+﻿=== FLUTTER & DART VERSION ===
+Flutter 3.35.6 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision 9f455d2486 (1 year, 1 month ago) • 2025-10-08 14:55:31 -0500
+Engine • hash a5f2c36e367c13f868cfe98db5806f562c52c35e (revision d2913632a4) (12 months ago) • 2025-10-07 17:26:21.000Z
+Tools • Dart 3.9.2 • DevTools 2.48.0
+
+=== GIT STATUS ===
+git : fatal: not a git repository (or any of the parent directories): .git
+At line:14 char:4
++   (git status --short 2>&1 | Out-String),
++    ~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: not a gi...ectories): .git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+=== EMULATOR DEVICE PROPERTIES ===
+sdk_gphone16k_x86_64
+17
+37
+Physical size: 1080x2400
+Physical density: 420
+

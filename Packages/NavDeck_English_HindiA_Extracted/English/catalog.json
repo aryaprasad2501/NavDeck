@@ -1,0 +1,185 @@
+{
+  "subjects": [
+    {
+      "id": "english",
+      "name": "English Language and Literature",
+      "chapters": [
+        {
+          "id": "english-ch-01",
+          "name": "Reading Skills",
+          "coverage": "Unseen factual/discursive passages; inference; vocabulary in context"
+        },
+        {
+          "id": "english-ch-02",
+          "name": "Grammar & Writing",
+          "coverage": "Contextual grammar: tenses, modals, subject-verb agreement, reported speech, determiners — verify exact syllabus blueprint"
+        },
+        {
+          "id": "english-ch-03",
+          "name": "Grammar & Writing",
+          "coverage": "Formal letter"
+        },
+        {
+          "id": "english-ch-04",
+          "name": "Grammar & Writing",
+          "coverage": "Analytical paragraph"
+        },
+        {
+          "id": "english-ch-05",
+          "name": "First Flight",
+          "coverage": "A Letter to God; Nelson Mandela: Long Walk to Freedom; Two Stories about Flying; From the Diary of Anne Frank; Glimpses of India; Mijbil the Otter; Madam Rides the Bus; The Sermon at Benares; The Proposal"
+        },
+        {
+          "id": "english-ch-06",
+          "name": "First Flight Poems",
+          "coverage": "Dust of Snow; Fire and Ice; A Tiger in the Zoo; How to Tell Wild Animals; The Ball Poem; Amanda!; The Trees; Fog; The Tale of Custard the Dragon; For Anne Gregory"
+        },
+        {
+          "id": "english-ch-07",
+          "name": "Footprints Without Feet",
+          "coverage": "A Triumph of Surgery; The Thief’s Story; The Midnight Visitor; A Question of Trust; Footprints Without Feet; The Making of a Scientist; The Necklace; Bholi; The Book That Saved the Earth"
+        },
+        {
+          "id": "english-exp-01",
+          "name": "A Letter to God",
+          "coverage": "Lencho’s faith, hailstorm, letter to God, post office employees’ response"
+        },
+        {
+          "id": "english-exp-02",
+          "name": "Nelson Mandela",
+          "coverage": "apartheid, freedom, courage, twin obligations, courage as triumph over fear"
+        },
+        {
+          "id": "english-exp-03",
+          "name": "Two Stories about Flying",
+          "coverage": "fear of flying, mother seagull, first flight, mysterious black aeroplane"
+        },
+        {
+          "id": "english-exp-04",
+          "name": "From the Diary of Anne Frank",
+          "coverage": "diary as confidante, loneliness, Mr Keesing, writing as self-expression"
+        },
+        {
+          "id": "english-exp-05",
+          "name": "Glimpses of India",
+          "coverage": "Coorg, coffee, Kodavu people, baker of Goa, tea gardens of Assam"
+        },
+        {
+          "id": "english-exp-06",
+          "name": "Mijbil the Otter",
+          "coverage": "Mijbil as pet otter, playfulness, adaptation, London journey"
+        },
+        {
+          "id": "english-exp-07",
+          "name": "Madam Rides the Bus",
+          "coverage": "Valli’s planning, bus journey, curiosity, dead cow, maturity"
+        },
+        {
+          "id": "english-exp-08",
+          "name": "The Sermon at Benares",
+          "coverage": "Kisa Gotami, death, mustard seeds, acceptance of mortality"
+        },
+        {
+          "id": "english-exp-09",
+          "name": "The Proposal",
+          "coverage": "Lomov, Natalya, Chubukov, land dispute, Oxen Meadows, marriage proposal"
+        },
+        {
+          "id": "english-exp-10",
+          "name": "Dust of Snow",
+          "coverage": "crow, hemlock tree, changed mood, small natural moment"
+        },
+        {
+          "id": "english-exp-11",
+          "name": "Fire and Ice",
+          "coverage": "desire, hatred, destructive human emotions"
+        },
+        {
+          "id": "english-exp-12",
+          "name": "A Tiger in the Zoo",
+          "coverage": "caged tiger, natural habitat, freedom, contrast"
+        },
+        {
+          "id": "english-exp-13",
+          "name": "How to Tell Wild Animals",
+          "coverage": "comic descriptions, identifying features, irony"
+        },
+        {
+          "id": "english-exp-14",
+          "name": "The Ball Poem",
+          "coverage": "lost ball, childhood loss, responsibility, acceptance"
+        },
+        {
+          "id": "english-exp-15",
+          "name": "Amanda!",
+          "coverage": "constant instructions, imagined escape, child’s need for space"
+        },
+        {
+          "id": "english-exp-16",
+          "name": "The Trees",
+          "coverage": "trees moving out, indoor confinement, return to nature"
+        },
+        {
+          "id": "english-exp-17",
+          "name": "Fog",
+          "coverage": "fog as cat, silent arrival and departure"
+        },
+        {
+          "id": "english-exp-18",
+          "name": "The Tale of Custard the Dragon",
+          "coverage": "mock bravery, real courage, pirate, contrast between boasting and action"
+        },
+        {
+          "id": "english-exp-19",
+          "name": "For Anne Gregory",
+          "coverage": "outer beauty, inner worth, love, identity"
+        },
+        {
+          "id": "english-exp-20",
+          "name": "A Triumph of Surgery",
+          "coverage": "Tricki’s overfeeding, Dr Herriot, simple diet and exercise"
+        },
+        {
+          "id": "english-exp-21",
+          "name": "The Thief’s Story",
+          "coverage": "Hari Singh, Anil, theft, trust, education, return"
+        },
+        {
+          "id": "english-exp-22",
+          "name": "The Midnight Visitor",
+          "coverage": "Ausable, Max, balcony trick, quick thinking"
+        },
+        {
+          "id": "english-exp-23",
+          "name": "A Question of Trust",
+          "coverage": "Horace Danby, Sherry the “lady”, fingerprints, irony"
+        },
+        {
+          "id": "english-exp-24",
+          "name": "Footprints Without Feet",
+          "coverage": "Griffin, invisibility, misuse of science, lawlessness"
+        },
+        {
+          "id": "english-exp-25",
+          "name": "The Making of a Scientist",
+          "coverage": "Richard Ebright, curiosity, butterfly research, perseverance"
+        },
+        {
+          "id": "english-exp-26",
+          "name": "The Necklace",
+          "coverage": "Matilda, borrowed necklace, years of hardship, revelation"
+        },
+        {
+          "id": "english-exp-27",
+          "name": "Bholi",
+          "coverage": "neglect, stammer, education, teacher, refusal of dowry marriage"
+        },
+        {
+          "id": "english-exp-28",
+          "name": "The Book That Saved the Earth",
+          "coverage": "Think-Tank, nursery rhymes, Martian misinterpretation, humour"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "packageId": "com.navdeck.science.cbse.class10.2026_27",
+  "packageName": "NavDeck CBSE Class 10 Science Practice Bank (Audited Candidate)",
+  "version": "1.1.0-audited",
+  "subject": "Science",
+  "class": 10,
+  "session": "CBSE 2026-27",
+  "questionCount": 575,
+  "language": "English",
+  "contentType": "original_practice",
+  "productionStatus": "audited_candidate_app_validated",
+  "sourceBasis": "CBSE Class X Science syllabus 2026-27, Subject Code 086; original practice questions, not copied official PYQs.",
+  "warning": "Automated structural checks do not establish independent human verification of every answer or solution.",
+  "schemaVersion": "navdeck-candidate-1",
+  "chapters": [
+    {
+      "name": "Chemical Reactions and Equations",
+      "syllabusStatus": "Summative",
+      "subjectArea": "Chemistry",
+      "questionCount": 30
+    },
+    {
+      "name": "Acids, Bases and Salts",
+      "syllabusStatus": "Summative",
+      "subjectArea": "Chemistry",
+      "questionCount": 30
+    },
+    {
+      "name": "Metals and Non-metals",
+      "syllabusStatus": "Summative",
+      "subjectArea": "Chemistry",
+      "questionCount": 30
+    },
+    {
+      "name": "Carbon and its Compounds",
+      "syllabusStatus": "Summative",
+      "subjectArea": "Chemistry",
+      "questionCount": 30
+    },
+    {
+      "name": "Periodic Classification of Elements",
+      "syllabusStatus": "Formative-only",
+      "subjectArea": "Chemistry",
+      "questionCount": 27
+    },
+    {
+      "name": "Life Processes",
+      "syllabusStatus": "Summative",
+      "subjectArea": "Biology",
+      "questionCount": 30
+    },
+    {
+      "name": "Control and Coordination",
+      "syllabusStatus": "Summative",
+      "subjectArea": "Biology",
+      "questionCount": 30
+    },
+    {
+      "name": "How do Organisms Reproduce?",
+      "syllabusStatus": "Summative",
+      "subjectArea": "Biology",
+      "questionCount": 30
+    },
+    {
+      "name": "Heredity and Evolution",
+      "syllabusStatus": "Formative-only / check school plan",
+      "subjectArea": "Biology",
+      "questionCount": 30
+    },
+    {
+      "name": "Light: Reflection and Refraction",
+      "syllabusStatus": "Summative",
+      "subjectArea": "Physics",
+      "questionCount": 60
+    },
+    {
+      "name": "The Human Eye and the Colourful World",
+      "syllabusStatus": "Summative",
+      "subjectArea": "Physics",
+      "questionCount": 30
+    },
+    {
+      "name": "Electricity",
+      "syllabusStatus": "Summative",
+      "subjectArea": "Physics",
+      "questionCount": 120
+    },
+    {
+      "name": "Magnetic Effects of Electric Current",
+      "syllabusStatus": "Check annual-syllabus note",
+      "subjectArea": "Physics",
+      "questionCount": 30
+    },
+    {
+      "name": "Our Environment",
+      "syllabusStatus": "Summative",
+      "subjectArea": "Environment",
+      "questionCount": 40
+    },
+    {
+      "name": "Practical Skills and Integrated Case Studies",
+      "syllabusStatus": "Practical / competency practice",
+      "subjectArea": "Integrated",
+      "questionCount": 28
+    }
+  ],
+  "packageVersion": "1.1.0-audited",
+  "title": "NavDeck CBSE Class 10 Science Practice Bank (Audited Candidate)",
+  "qaStatus": "Audited Candidate: 100% of questions audited; 30 Cartesian sign defects corrected; syllabus status mapped; app import and rendering validated.",
+  "files": [
+    "catalog.json",
+    "questions.json",
+    "QA_Audit_Report.txt",
+    "CORRECTION_LOG.md",
+    "SCIENCE_SYLLABUS_COVERAGE.md"
+  ]
+}

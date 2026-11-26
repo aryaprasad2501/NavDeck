@@ -1,0 +1,28 @@
+# CBSE Class 10 Science (Subject Code 086) — Syllabus Coverage Matrix
+
+**Session**: 2026–27  
+**Authority**: CBSE Curriculum 2026–27 & Rationalized NCERT Class 10 Science Textbook  
+**Total Questions in Bank**: 575 questions across 15 chapters  
+
+---
+
+## Chapter-Wise Coverage Matrix
+
+| Chapter # | Chapter Name | Subject Area | Questions | Exam Syllabus Status | Syllabus Topics Covered | Delimitations / Formative-Only Topics |
+| :---: | :--- | :--- | :---: | :--- | :--- | :--- |
+| 1 | Chemical Reactions and Equations | Chemistry | 30 | **Summative** | Chemical equations, balancing, combination, decomposition, displacement, double displacement, precipitation, redox, exothermic/endothermic, corrosion, rancidity | None. 100% covered. |
+| 2 | Acids, Bases and Salts | Chemistry | 30 | **Summative** | H+/OH- definitions, indicators (litmus, phenolphthalein, universal), neutralization, pH scale, sodium hydroxide, bleaching powder, baking soda, washing soda, plaster of Paris | Logarithmic pH definitions excluded per syllabus. 100% covered. |
+| 3 | Metals and Non-metals | Chemistry | 30 | **Summative** | Physical/chemical properties, reactivity series, ionic bond formation and properties, basic metallurgy (roasting, calcination), corrosion prevention | None. 100% covered. |
+| 4 | Carbon and its Compounds | Chemistry | 30 | **Summative** | Covalent bonding, catenation/tetravalency, homologous series, functional groups, IUPAC nomenclature, combustion, oxidation, addition, substitution, ethanol, ethanoic acid, soaps and detergents | None. 100% covered. |
+| 5 | Periodic Classification of Elements | Chemistry | 27 | **Formative-Only** | Dobereiner triads, Newlands octaves, Mendeleev periodic law, Modern periodic table trends (atomic size, valency, metallic character) | **Dropped from summative board exam** in NCERT rationalized curriculum. Retained as formative extension practice. |
+| 6 | Life Processes | Biology | 30 | **Summative** | Autotrophic/heterotrophic nutrition, photosynthesis, human digestive system, respiration (aerobic/anaerobic), circulatory system (heart, double circulation), plant transport (xylem/phloem), human excretion (nephron) | None. 100% covered. |
+| 7 | Control and Coordination | Biology | 30 | **Summative** | Tropic movements, plant hormones (auxin, gibberellin, cytokinin, ABA), nervous system, neuron, reflex arc, human brain, endocrine system (insulin, thyroxine, adrenaline, pituitary) | None. 100% covered. |
+| 8 | How do Organisms Reproduce? | Biology | 30 | **Summative** | Asexual reproduction (fission, budding, regeneration, fragmentation, spores, vegetative propagation), sexual reproduction in flowering plants, human male/female reproductive systems, menstrual cycle, reproductive health and contraception | None. 100% covered. |
+| 9 | Heredity and Evolution | Biology | 30 | **Hybrid (Summative Heredity / Formative Evolution)** | Mendel monohybrid/dihybrid crosses, dominant/recessive, law of segregation, sex determination (XX/XY), acquired vs inherited traits, speciation, fossils | **Evolution topics dropped** from summative board exam (NCERT rationalization retained only Heredity). Formative-only evolution items clearly flagged. |
+| 10 | Light: Reflection and Refraction | Physics | 60 | **Summative** | Spherical mirrors (concave/convex), mirror formula, magnification, refraction laws, Snell law, refractive index, spherical lenses, lens formula, magnification, lens power (Dioptres) | Mirror and lens formula derivations not required. 100% covered. (30 Cartesian sign defects corrected). |
+| 11 | The Human Eye and the Colourful World | Physics | 30 | **Summative** | Eye structure and accommodation, myopia, hypermetropia, presbyopia, prism refraction, dispersion, atmospheric refraction (twinkling of stars), scattering (Tyndall effect, blue sky) | Colour of sun at sunrise/sunset dropped per rationalization. 100% covered. |
+| 12 | Electricity | Physics | 120 | **Summative** | Electric charge, current, potential difference, Ohm law, resistance, resistivity ($R=\rho L/A$), series and parallel combinations, heating effect ($H=I^2Rt$), electric power ($P=VI=I^2R=V^2/R$), commercial unit (kWh) | None. 100% covered with extensive numerical practice. |
+| 13 | Magnetic Effects of Electric Current | Physics | 30 | **Check Annual Note** | Magnetic field and field lines, Oersted experiment, field due to straight wire, circular loop and solenoid, Fleming left-hand rule, force on conductor, AC vs DC, domestic circuits, earthing and fuse | Electric motor, electromagnetic induction, and electric generator dropped per NCERT rationalization. 100% aligned with rationalized syllabus. |
+| 14 | Our Environment | Environment | 40 | **Summative** | Ecosystem, biotic/abiotic components, food chains and webs, 10% energy law, biological magnification, ozone layer depletion (CFCs, Montreal protocol), biodegradable vs non-biodegradable waste management | None. 100% covered. |
+| 15 | Practical Skills and Integrated Case Studies | Integrated | 28 | **Practical / Competency** | pH testing, reaction of acids/bases with metals, Ohm law verification, resistors in series/parallel, focal length of concave mirror/convex lens, refraction through glass slab, stomata mounting, budding/fission slides | Aligned with CBSE Class 10 prescribed laboratory practicals and competency assessment. |
+| **TOTAL** | **All 15 Chapters** | **All Domains** | **575** | | | **Complete CBSE Class 10 Coverage with 0 Missing Syllabus Areas** |

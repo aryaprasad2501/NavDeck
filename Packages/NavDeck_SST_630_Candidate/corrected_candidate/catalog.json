@@ -1,0 +1,311 @@
+{
+  "subjects": [
+    {
+      "subjectId": "social-science",
+      "subjectName": "Social Science",
+      "class": "10",
+      "board": "CBSE",
+      "session": "2026-27",
+      "chapters": [
+        {
+          "chapterId": "rise-of-nationalism-in-europe",
+          "chapterName": "The Rise of Nationalism in Europe",
+          "book": "History",
+          "questionCount": 41,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 11,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 2
+          }
+        },
+        {
+          "chapterId": "nationalism-in-india",
+          "chapterName": "Nationalism in India",
+          "book": "History",
+          "questionCount": 50,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 11,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 3,
+            "Map-based": 8
+          }
+        },
+        {
+          "chapterId": "making-of-a-global-world",
+          "chapterName": "The Making of a Global World",
+          "book": "History",
+          "questionCount": 39,
+          "syllabusStatus": "Board exam: subtopics 1–1.3 only; later sections are interdisciplinary/internal assessment",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 10,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 1
+          }
+        },
+        {
+          "chapterId": "age-of-industrialisation",
+          "chapterName": "The Age of Industrialisation",
+          "book": "History",
+          "questionCount": 38,
+          "syllabusStatus": "Periodic assessment only; not to be presented as board-exam content unless school requires it",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 10,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8
+          }
+        },
+        {
+          "chapterId": "print-culture-modern-world",
+          "chapterName": "Print Culture and the Modern World",
+          "book": "History",
+          "questionCount": 41,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 11,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 2
+          }
+        },
+        {
+          "chapterId": "resources-and-development",
+          "chapterName": "Resources and Development",
+          "book": "Geography",
+          "questionCount": 47,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 11,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 2,
+            "Map-based": 6
+          }
+        },
+        {
+          "chapterId": "forest-and-wildlife-resources",
+          "chapterName": "Forest and Wildlife Resources",
+          "book": "Geography",
+          "questionCount": 39,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 10,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 1
+          }
+        },
+        {
+          "chapterId": "water-resources",
+          "chapterName": "Water Resources",
+          "book": "Geography",
+          "questionCount": 48,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 11,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 1,
+            "Map-based": 8
+          }
+        },
+        {
+          "chapterId": "agriculture",
+          "chapterName": "Agriculture",
+          "book": "Geography",
+          "questionCount": 48,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 11,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 1,
+            "Map-based": 8
+          }
+        },
+        {
+          "chapterId": "minerals-energy-resources",
+          "chapterName": "Minerals and Energy Resources",
+          "book": "Geography",
+          "questionCount": 51,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 10,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 1,
+            "Map-based": 12
+          }
+        },
+        {
+          "chapterId": "manufacturing-industries",
+          "chapterName": "Manufacturing Industries",
+          "book": "Geography",
+          "questionCount": 42,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 10,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 1,
+            "Map-based": 3
+          }
+        },
+        {
+          "chapterId": "lifelines-national-economy",
+          "chapterName": "Lifelines of National Economy",
+          "book": "Geography",
+          "questionCount": 41,
+          "syllabusStatus": "Board exam: map pointing only; conceptual practice marked extension/interdisciplinary",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 10,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Map-based": 3
+          }
+        },
+        {
+          "chapterId": "power-sharing",
+          "chapterName": "Power-sharing",
+          "book": "Political Science",
+          "questionCount": 40,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 11,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 1
+          }
+        },
+        {
+          "chapterId": "federalism",
+          "chapterName": "Federalism",
+          "book": "Political Science",
+          "questionCount": 41,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 11,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 2
+          }
+        },
+        {
+          "chapterId": "gender-religion-caste",
+          "chapterName": "Gender, Religion and Caste",
+          "book": "Political Science",
+          "questionCount": 38,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 10,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8
+          }
+        },
+        {
+          "chapterId": "political-parties",
+          "chapterName": "Political Parties",
+          "book": "Political Science",
+          "questionCount": 40,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 11,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 1
+          }
+        },
+        {
+          "chapterId": "outcomes-of-democracy",
+          "chapterName": "Outcomes of Democracy",
+          "book": "Political Science",
+          "questionCount": 39,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 10,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 1
+          }
+        },
+        {
+          "chapterId": "development",
+          "chapterName": "Development",
+          "book": "Economics",
+          "questionCount": 40,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 11,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 1
+          }
+        },
+        {
+          "chapterId": "sectors-indian-economy",
+          "chapterName": "Sectors of the Indian Economy",
+          "book": "Economics",
+          "questionCount": 40,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 11,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 1
+          }
+        },
+        {
+          "chapterId": "money-and-credit",
+          "chapterName": "Money and Credit",
+          "book": "Economics",
+          "questionCount": 40,
+          "syllabusStatus": "Board-exam syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 11,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 1
+          }
+        },
+        {
+          "chapterId": "globalisation-indian-economy",
+          "chapterName": "Globalisation and the Indian Economy",
+          "book": "Economics",
+          "questionCount": 40,
+          "syllabusStatus": "Board exam: What is globalisation? and enabling factors; later topics/interdisciplinary content as specified by syllabus",
+          "questionTypes": {
+            "Short Answer": 10,
+            "Case-based": 11,
+            "Assertion-Reason": 10,
+            "Multiple Choice": 8,
+            "Long Answer": 1
+          }
+        }
+      ]
+    }
+  ]
+}

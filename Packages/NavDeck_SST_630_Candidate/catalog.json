@@ -1,0 +1,160 @@
+{
+  "subjects": [
+    {
+      "subjectId": "social-science",
+      "subjectName": "Social Science",
+      "class": "10",
+      "board": "CBSE",
+      "session": "2026-27",
+      "chapters": [
+        {
+          "chapterId": "rise-of-nationalism-in-europe",
+          "chapterName": "The Rise of Nationalism in Europe",
+          "questionCount": 30,
+          "book": "History",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "nationalism-in-india",
+          "chapterName": "Nationalism in India",
+          "questionCount": 30,
+          "book": "History",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "making-of-a-global-world",
+          "chapterName": "The Making of a Global World",
+          "questionCount": 30,
+          "book": "History",
+          "syllabusStatus": "Board exam: subtopics 1–1.3 only; later sections are interdisciplinary/internal assessment"
+        },
+        {
+          "chapterId": "age-of-industrialisation",
+          "chapterName": "The Age of Industrialisation",
+          "questionCount": 30,
+          "book": "History",
+          "syllabusStatus": "Periodic assessment only; not to be presented as board-exam content unless school requires it"
+        },
+        {
+          "chapterId": "print-culture-modern-world",
+          "chapterName": "Print Culture and the Modern World",
+          "questionCount": 30,
+          "book": "History",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "resources-and-development",
+          "chapterName": "Resources and Development",
+          "questionCount": 30,
+          "book": "Geography",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "forest-and-wildlife-resources",
+          "chapterName": "Forest and Wildlife Resources",
+          "questionCount": 30,
+          "book": "Geography",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "water-resources",
+          "chapterName": "Water Resources",
+          "questionCount": 30,
+          "book": "Geography",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "agriculture",
+          "chapterName": "Agriculture",
+          "questionCount": 30,
+          "book": "Geography",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "minerals-energy-resources",
+          "chapterName": "Minerals and Energy Resources",
+          "questionCount": 30,
+          "book": "Geography",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "manufacturing-industries",
+          "chapterName": "Manufacturing Industries",
+          "questionCount": 30,
+          "book": "Geography",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "lifelines-national-economy",
+          "chapterName": "Lifelines of National Economy",
+          "questionCount": 30,
+          "book": "Geography",
+          "syllabusStatus": "Board exam: map pointing only; conceptual practice marked extension/interdisciplinary"
+        },
+        {
+          "chapterId": "power-sharing",
+          "chapterName": "Power-sharing",
+          "questionCount": 30,
+          "book": "Political Science",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "federalism",
+          "chapterName": "Federalism",
+          "questionCount": 30,
+          "book": "Political Science",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "gender-religion-caste",
+          "chapterName": "Gender, Religion and Caste",
+          "questionCount": 30,
+          "book": "Political Science",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "political-parties",
+          "chapterName": "Political Parties",
+          "questionCount": 30,
+          "book": "Political Science",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "outcomes-of-democracy",
+          "chapterName": "Outcomes of Democracy",
+          "questionCount": 30,
+          "book": "Political Science",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "development",
+          "chapterName": "Development",
+          "questionCount": 30,
+          "book": "Economics",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "sectors-indian-economy",
+          "chapterName": "Sectors of the Indian Economy",
+          "questionCount": 30,
+          "book": "Economics",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "money-and-credit",
+          "chapterName": "Money and Credit",
+          "questionCount": 30,
+          "book": "Economics",
+          "syllabusStatus": "Board-exam syllabus"
+        },
+        {
+          "chapterId": "globalisation-indian-economy",
+          "chapterName": "Globalisation and the Indian Economy",
+          "questionCount": 30,
+          "book": "Economics",
+          "syllabusStatus": "Board exam: What is globalisation? and enabling factors; later topics/interdisciplinary content as specified by syllabus"
+        }
+      ]
+    }
+  ]
+}

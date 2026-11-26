@@ -1,0 +1,113 @@
+﻿=== BATCH 02 ARCHIVE & PACKAGE VALIDATION ===
+Downloaded ZIP Path: C:\Users\WORK\Downloads\NavDeck_Maths_Batch02_Questions_Only.zip
+Outer ZIP Size: 106766 bytes
+Inner .navdeck Filename: NavDeck_Maths_Batch02.navdeck (56203 bytes)
+Total Questions in questions.json: 40
+Distinct Question IDs: 40
+Subject ID / Name: mathematics-standard / Mathematics Standard
+Chapters in questions.json:
+  - : 40 questions
+
+Question Types in questions.json:
+  - MCQ: 6 questions
+  - Assertionâ€“Reason: 4 questions
+  - Long Answer: 16 questions
+  - Short Answer: 7 questions
+  - Case-Based: 7 questions
+
+Difficulties in questions.json:
+  - Easy: 6 questions
+  - Medium: 16 questions
+  - Hard: 14 questions
+  - Challenge: 4 questions
+
+Answer Key / Worked Solution Presence:
+  - includesAnswersAndSolutions in manifest.json: false
+  - Questions with non-empty answerText: 0
+  - Questions with non-empty solutionText / solutionBlocks: 0
+=== MANIFEST.JSON ===
+{
+  "format": "navdeck-question-bank",
+  "schemaVersion": "1.0.0",
+  "bankId": "maths-batch-02",
+  "title": "NavDeck Maths Question Bank â€” Batch 02",
+  "createdDate": "2026-10-28",
+  "class": 10,
+  "academicSession": "2026-27",
+  "subjectId": "mathematics-standard",
+  "subjectCode": "041",
+  "files": {
+    "catalog": "catalog.json",
+    "questions": "questions.json",
+    "readme": "README.txt",
+    "printablePdf": "Question_Bank.pdf"
+  },
+  "questionCount": 40,
+  "chapters": [
+    {
+      "id": "mathematics-standard-some-applications-of-trigonometry",
+      "name": "Some Applications of Trigonometry",
+      "count": 10
+    },
+    {
+      "id": "mathematics-standard-surface-areas-and-volumes",
+      "name": "Surface Areas and Volumes",
+      "count": 10
+    },
+    {
+      "id": "mathematics-standard-statistics",
+      "name": "Statistics",
+      "count": 10
+    },
+    {
+      "id": "mathematics-standard-probability",
+      "name": "Probability",
+      "count": 10
+    }
+  ],
+  "includesAnswersAndSolutions": false,
+  "recommendedStudentLanguage": "English except language-subject content as appropriate",
+  "note": "All questions in this batch are original practice, not verbatim official CBSE questions."
+}
+=== CATALOG.JSON ===
+{
+  "schemaVersion": "1.0.0",
+  "academicSession": "2026-27",
+  "class": 10,
+  "subjects": [
+    {
+      "id": "mathematics-standard",
+      "name": "Mathematics Standard",
+      "code": "041",
+      "language": "English",
+      "sections": [
+        {
+          "id": "mathematics",
+          "name": "Mathematics",
+          "chapters": [
+            {
+              "id": "mathematics-standard-some-applications-of-trigonometry",
+              "name": "Some Applications of Trigonometry",
+              "questionCount": 10
+            },
+            {
+              "id": "mathematics-standard-surface-areas-and-volumes",
+              "name": "Surface Areas and Volumes",
+              "questionCount": 10
+            },
+            {
+              "id": "mathematics-standard-statistics",
+              "name": "Statistics",
+              "questionCount": 10
+            },
+            {
+              "id": "mathematics-standard-probability",
+              "name": "Probability",
+              "questionCount": 10
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

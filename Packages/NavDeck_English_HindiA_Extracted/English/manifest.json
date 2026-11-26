@@ -1,0 +1,13 @@
+{
+  "packageId": "com.navdeck.english.cbse.class10.2026_27",
+  "name": "NavDeck English Language and Literature Class 10 2026-27 Practice Bank",
+  "version": "1.2.0-expanded-qa-candidate",
+  "class": "10",
+  "board": "CBSE",
+  "subject": "English Language and Literature",
+  "subjectCode": "184",
+  "language": "en",
+  "questionCount": 406,
+  "status": "expanded_qa_candidate_not_fully_human_verified",
+  "description": "Expanded original practice bank aligned to the official 2026-27 syllabus. Structural QA and syllabus mapping performed; literature answers still require line-by-line NCERT review and actual NavDeck import testing. Not official PYQs."
+}

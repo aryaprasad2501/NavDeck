@@ -1,0 +1,80 @@
+NAVDECK SCIENCE PRACTICE BANK — INITIAL STRUCTURAL QA
+========================================================
+
+{
+  "questionCount": 575,
+  "uniqueIds": 575,
+  "duplicateExactStems": 0,
+  "missingQuestionText": 0,
+  "missingAnswers": 0,
+  "missingSolutions": 0,
+  "chapterCounts": {
+    "Chemical Reactions and Equations": 30,
+    "Acids, Bases and Salts": 30,
+    "Metals and Non-metals": 30,
+    "Carbon and its Compounds": 30,
+    "Periodic Classification of Elements": 27,
+    "Life Processes": 30,
+    "Control and Coordination": 30,
+    "How do Organisms Reproduce?": 30,
+    "Heredity and Evolution": 30,
+    "Light: Reflection and Refraction": 60,
+    "The Human Eye and the Colourful World": 30,
+    "Electricity": 120,
+    "Magnetic Effects of Electric Current": 30,
+    "Our Environment": 40,
+    "Practical Skills and Integrated Case Studies": 28
+  },
+  "questionTypeCounts": {
+    "Equation balancing": 4,
+    "Short Answer": 4,
+    "Equation writing": 10,
+    "Reasoning": 87,
+    "Application": 46,
+    "Experiment-based": 6,
+    "Case-based": 42,
+    "Recall": 133,
+    "Equation/concept": 1,
+    "Compare": 11,
+    "Health literacy": 3,
+    "Genetics problem": 4,
+    "Formula": 6,
+    "Numerical": 148,
+    "Ray-diagram reasoning": 3,
+    "Graph interpretation": 2,
+    "Safety application": 4,
+    "Formative extension": 5,
+    "Practical interpretation": 1,
+    "Experimental design": 2,
+    "Practical reasoning": 2,
+    "Scientific method": 1,
+    "Practical safety": 1,
+    "Safety": 3,
+    "Practical": 4,
+    "MCQ": 28,
+    "Assertion–Reason": 13,
+    "Practical skills": 1
+  },
+  "difficultyCounts": {
+    "Medium": 374,
+    "Easy": 104,
+    "Hard": 97
+  },
+  "independentHumanLineByLineAuditCompleted": false,
+  "independentRecalculationOfEveryAnswerCompleted": false,
+  "stepByStepAuditOfEverySolutionCompleted": false,
+  "navdeckImporterCompatibilityTestCompleted": false,
+  "flutterRenderingTestCompleted": false,
+  "releaseRecommendation": "TECHNICALLY STRUCTURED CANDIDATE — content and app validation still required"
+}
+
+IMPORTANT LIMITATIONS
+- Candidate bank; not a fully independently verified production release.
+- Scientific answers and worked solutions have not all been independently human-audited line by line.
+- App importer compatibility and actual Flutter question/solution rendering have not been tested.
+- All questions are original practice material, not official CBSE PYQs.
+- Check syllabusStatus against the school assessment plan; some topics are formative-only or require confirmation for year-end assessment.
+- Some numerical families provide repeated practice; review for pedagogical diversity and correctness before release.
+
+Official syllabus: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf
+Official sample-paper page: https://cbseacademic.nic.in/sqp_classx_2026-27.html

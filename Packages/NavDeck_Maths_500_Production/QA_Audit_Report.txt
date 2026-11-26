@@ -1,0 +1,44 @@
+NAVDECK MATHS STANDARD — 500-QUESTION QA RELEASE
+CBSE Class X | Session 2026–27
+
+PACKAGE CONTENTS
+- 500 original practice questions across all 14 Class X Mathematics chapters.
+- Difficulty: 261 Medium, 118 Hard, 121 Extreme Challenge.
+- Every question includes an answer and a worked solution/method field.
+- Every item has QA metadata for question review, answer recomputation, solution-step check, duplicate-stem scan, and provenance review.
+- Questions are original practice, not official CBSE PYQs.
+
+CHAPTER COUNTS
+- Real Numbers: 36
+- Polynomials: 36
+- Pair of Linear Equations in Two Variables: 36
+- Quadratic Equations: 36
+- Arithmetic Progressions: 36
+- Coordinate Geometry: 36
+- Triangles: 36
+- Circles: 36
+- Introduction to Trigonometry: 36
+- Some Applications of Trigonometry: 36
+- Areas Related to Circles: 36
+- Surface Areas and Volumes: 36
+- Statistics: 36
+- Probability: 32
+
+AUDIT CHECKS RUN
+- JSON parse and package schema shape.
+- Exactly 500 questions.
+- 500 unique question IDs.
+- 500 unique question stems within their chapter.
+- No missing question text, answer, solution, chapter, or provenance fields.
+- No leftover drafting annotations such as “Correct value:” or TODO/FIXME.
+- All questions marked as original practice; no item falsely marked as official.
+- Formula-based arithmetic and derivations were recomputed during generation; known duplicate and wording issues discovered during QA were corrected.
+- Package archive integrity checks run after writing files.
+
+QA SCOPE / IMPORTANT LIMITATION
+This is a formula-constructed, programmatically checked production candidate. The solution field is present for every item and contains the derivation/method used. Programmatic checks cannot substitute for a live import/render test in the NavDeck app or a teacher's review against the final CBSE syllabus/sample-paper marking scheme. Before treating it as an app-store/board-prep final, import the package in NavDeck and spot-check rendering of √, π, θ, superscripts/subscripts and fractions on-device. No question is represented as an official CBSE PYQ.
+
+RELEASE POLICY
+- Keep “Original Practice” provenance visible in content metadata.
+- Do not claim official PYQ provenance.
+- If an importer fails to render a symbol, fix rendering rather than silently changing the mathematics.

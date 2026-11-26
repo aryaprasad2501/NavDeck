@@ -1,0 +1,9 @@
+NavDeck English + Hindi A Expanded Candidate v1.2.0 — QA Report
+
+English: count=406; unique_ids=True; missing_required_fields=0; MCQs_without_4_options=0; duplicate_normalized_questions=0; UTF-8=PASS
+Hindi A: count=300; unique_ids=True; missing_required_fields=0; MCQs_without_4_options=0; duplicate_normalized_questions=0; UTF-8=PASS
+Hindi excluded-text question guardrail: PASS
+Limitations: literature answer guides not line-by-line NCERT certified; on-device NavDeck import/render test not run; not official PYQs; not production certified.
+
+Official syllabus index: https://cbseacademic.nic.in/curriculum_2027.html
+Status: EXPANDED QA CANDIDATE — NOT FINAL/PRODUCTION CERTIFIED.
